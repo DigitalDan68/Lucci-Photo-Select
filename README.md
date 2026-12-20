@@ -1,6 +1,8 @@
-# Lucci's Photo Select 0.2
+# Lucci Photo Select
 
-A local macOS/Windows photo-culling desktop app. Coral, pink and purple branding with persistent light/dark appearance. No editing adjustments are provided.
+A macOS and Windows desktop app for culling JPEG and RAW shoots locally. It pairs camera files, groups bursts, suggests a shortlist, and exports selected originals. The Electron app uses LibRaw to decode supported RAW formats for full-resolution comparison.
+
+[Build and develop locally](#development-and-builds)
 
 ## Workflow
 
